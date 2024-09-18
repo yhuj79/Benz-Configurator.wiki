@@ -1,12 +1,12 @@
 ### 문제 상황
 
-초기에 메인 페이지에 백그라운드로 삽입할 인트로 화면은 gif 파일을 사용하여 적용할 예정이였다.
+초기에 메인 페이지에 백그라운드로 삽입할 인트로 화면은 gif 파일을 사용하여 적용할 예정이었다.
 
 ```html
 <img alt="intro" src={require("../../assets/main/intro.gif")} />
 ```
 
-하지만 gif로 사용하다보니 화질과 프레임 측면에서 아쉬운 부분이 생겨 mp4 파일을 사용하기로 계획을 수정했다. muted, autoPlay, loop 옵션을 통해 백그라운드로 반복 재생되게끔 설정했다.
+하지만 gif는 화질과 프레임 측면에서 아쉬운 부분이 있어 mp4 파일을 사용하기로 계획을 수정했다. muted, autoPlay, loop 옵션을 통해 백그라운드 화면에서 반복 재생하게 설정했다.
 
 ```html
 <video muted autoPlay loop>
@@ -14,7 +14,7 @@
 </video>
 ```
 
-PC 브라우저에서는 정상적으로 작동했으나, iOS 환경에서 영상이 출력되지 않고 검은 화면으로 나오는 현상이 발생했다.
+브라우저에서 정상적으로 작동했으나, iOS 환경에서 영상이 출력되지 않고 검은 화면으로 나오는 현상이 발생했다.
 
 <img align=top src=https://github.com/user-attachments/assets/3845aa63-3c5f-4fa5-b0b4-ccb8e9878ed8 height=300>
 
