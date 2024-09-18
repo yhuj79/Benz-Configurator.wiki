@@ -16,7 +16,7 @@
 
 브라우저에서 정상적으로 작동했으나, iOS 환경에서 영상이 출력되지 않고 검은 화면으로 나오는 현상이 발생했다.
 
-<img align=top src=https://github.com/user-attachments/assets/3845aa63-3c5f-4fa5-b0b4-ccb8e9878ed8 height=300>
+<img alt="" src=https://github.com/user-attachments/assets/3845aa63-3c5f-4fa5-b0b4-ccb8e9878ed8 height=300>
 
 ### 원인
 
@@ -24,7 +24,7 @@ iOS 환경에서는 웹 페이지에서 비디오가 자동 재생되려면 몇 
 
 이와 유사한 예시로, 롤렉스 홈페이지에서도 autoPlay, loop, playsInline을 통해 video를 실행하고 있는 것을 확인할 수 있다.
 
-<img align=top src=https://github.com/user-attachments/assets/87a84656-723c-47cd-abe2-4a622e57c5f6 height=300>
+<img alt="" src=https://github.com/user-attachments/assets/87a84656-723c-47cd-abe2-4a622e57c5f6 height=300>
 
 이는 프로젝트에서 구현하고자 하는 인트로 영상 구조와 거의 흡사하다.
 
@@ -39,6 +39,6 @@ playsInline 속성을 추가하여, 비디오가 인라인으로 재생되도록
 ```
 
 <div>
-    <img align=top src=https://raw.githubusercontent.com/yhuj79/Benz-Configurator/main/client/src/assets/readme/7.png height=300>
-    <img align=top src=https://raw.githubusercontent.com/yhuj79/Benz-Configurator/main/client/src/assets/readme/9.png height=300>
+    <img alt="" src=https://raw.githubusercontent.com/yhuj79/Benz-Configurator/main/client/src/assets/readme/7.png height=300>
+    <img alt="" src=https://raw.githubusercontent.com/yhuj79/Benz-Configurator/main/client/src/assets/readme/9.png height=300>
 </div>
