@@ -17,6 +17,8 @@ Configuration Page의 초기 로딩이 굉장히 오래 걸린다. 인터넷 환
   <br><br>
 </div>
 
+이는 사용자의 인터넷 환경에 따라 다소 차이가 있을 수 있지만, 이전의 적용 방식보다는 훨씬 개선된 것으로 보여진다.
+
 [Configuration.jsx](https://github.com/yhuj79/Benz-Configurator/blob/main/client/src/pages/Configuration.jsx)
 
 [preloadImages.js](https://github.com/yhuj79/Benz-Configurator/blob/main/client/src/utils/preloadImages.js)
