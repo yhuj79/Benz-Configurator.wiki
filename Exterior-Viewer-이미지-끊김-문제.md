@@ -21,7 +21,7 @@
 
 이 방식은 이미지 끊김 개선에는 효과적이지만, 많은 양의 이미지를 로딩 후 뷰어를 렌더링하기 때문에 초기 로딩이 길다는 단점이 있다.
 
-자세한 원리에 대해서는 블로그 정리글 참조.
+[Pre Loading 추가 개선 사항](https://github.com/yhuj79/Benz-Configurator/wiki/%08Pre-Loading-%EC%86%8D%EB%8F%84-%EB%AC%B8%EC%A0%9C)
 
 [React에서 이미지 Pre Loading 처리 테스트 해보기](https://yhuj79.github.io/React/240608)
 
