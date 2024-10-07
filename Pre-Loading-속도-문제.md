@@ -1,6 +1,6 @@
 ### 문제 상황
 
-Configuration Page의 초기 로딩이 굉장히 오래 걸린다. 인터넷 환경이 안 좋은 경우 이 기다림은 배가 되고, 심각한 경우 무한 로딩에 가까운 증상까지 발견되었다.
+Configuration Page의 초기 로딩이 굉장히 오래 걸린다. 인터넷 환경이 안 좋은 경우 더욱 길어지고, 무한 로딩에 가까운 증상까지 나타났다.
 
 <img align=top src=https://raw.githubusercontent.com/yhuj79/Benz-Configurator/main/client/src/assets/readme/12.gif>
 
