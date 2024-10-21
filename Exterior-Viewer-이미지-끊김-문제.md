@@ -23,6 +23,6 @@
 
 [Pre Loading 추가 개선 사항](https://github.com/yhuj79/Benz-Configurator/wiki/%08Pre-Loading-%EC%86%8D%EB%8F%84-%EB%AC%B8%EC%A0%9C)
 
-[React에서 이미지 Pre Loading 처리 테스트 해보기](https://yhuj79.github.io/React/240608)
+[React에서 이미지 Pre Loading 처리 테스트해 보기](https://yhuj79.github.io/React/240608)
 
 [preloadImages.js](https://github.com/yhuj79/Benz-Configurator/blob/main/client/src/utils/preloadImages.js)
